@@ -107,6 +107,10 @@ export function useSpeechRecognition(onTranscript: (transcript: string) => void)
 
       for (let index = event.resultIndex; index < event.results.length; index += 1) {
         const result = event.results[index];
+        if (!result) {
+          continue;
+        }
+
         const transcript = result[0]?.transcript ?? "";
 
         if (result.isFinal) {

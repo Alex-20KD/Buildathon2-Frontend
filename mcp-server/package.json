@@ -1,0 +1,29 @@
+{
+  "name": "portoasiste-mcp-server",
+  "version": "1.0.0",
+  "description": "Servidor MCP de solo lectura para trámites, requisitos y costos de PortoAsiste IA.",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "portoasiste-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.2",
+    "typescript": "~6.0.2"
+  }
+}
